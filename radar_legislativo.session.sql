@@ -1,9 +1,7 @@
-SELECT current_database(), current_schema();
 
-SELECT table_schema, table_name
-FROM information_schema.tables
-WHERE table_schema IN ('bronze', 'silver', 'gold')
-ORDER BY table_schema, table_name;SELECT table_schema, table_name
-FROM information_schema.tables
-WHERE table_schema IN ('bronze', 'silver', 'gold')
-ORDER BY table_schema, table_name;
+SELECT
+    id_ingestao,
+    id_externo,
+    jsonb_pretty(payload) AS payload_formatado
+FROM bronze.raw_votacoes
+LIMIT 5;
