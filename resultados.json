@@ -1,0 +1,27 @@
+[
+  {
+    "id_ingestao": "1",
+    "id_externo": "2589912-45",
+    "payload_formatado": "{\n    \"id\": \"2589912-45\",\n    \"uri\": \"https://dadosabertos.camara.leg.br/api/v2/votacoes/2589912-45\",\n    \"data\": \"2026-03-26\",\n    \"uriOrgao\": \"https://dadosabertos.camara.leg.br/api/v2/orgaos/180\",\n    \"aprovacao\": 1,\n    \"descricao\": \"Aprovada a Redação Final, assinada pelo relator, Dep. Rafael Prudente (MDB/DF).\",\n    \"uriEvento\": \"https://dadosabertos.camara.leg.br/api/v2/eventos/81441\",\n    \"siglaOrgao\": \"PLEN\",\n    \"dataHoraRegistro\": \"2026-03-26T11:31:47\",\n    \"proposicaoObjeto\": null,\n    \"uriProposicaoObjeto\": null\n}"
+  },
+  {
+    "id_ingestao": "2",
+    "id_externo": "2589912-43",
+    "payload_formatado": "{\n    \"id\": \"2589912-43\",\n    \"uri\": \"https://dadosabertos.camara.leg.br/api/v2/votacoes/2589912-43\",\n    \"data\": \"2026-03-26\",\n    \"uriOrgao\": \"https://dadosabertos.camara.leg.br/api/v2/orgaos/180\",\n    \"aprovacao\": 1,\n    \"descricao\": \"Aprovada a Emenda de Redação nº 1.\",\n    \"uriEvento\": \"https://dadosabertos.camara.leg.br/api/v2/eventos/81441\",\n    \"siglaOrgao\": \"PLEN\",\n    \"dataHoraRegistro\": \"2026-03-26T11:31:30\",\n    \"proposicaoObjeto\": null,\n    \"uriProposicaoObjeto\": null\n}"
+  },
+  {
+    "id_ingestao": "3",
+    "id_externo": "2589912-41",
+    "payload_formatado": "{\n    \"id\": \"2589912-41\",\n    \"uri\": \"https://dadosabertos.camara.leg.br/api/v2/votacoes/2589912-41\",\n    \"data\": \"2026-03-26\",\n    \"uriOrgao\": \"https://dadosabertos.camara.leg.br/api/v2/orgaos/180\",\n    \"aprovacao\": 1,\n    \"descricao\": \"Aprovada a Medida Provisória nº 1.326, de 2025, na forma do Projeto de Lei de Conversão.\",\n    \"uriEvento\": \"https://dadosabertos.camara.leg.br/api/v2/eventos/81441\",\n    \"siglaOrgao\": \"PLEN\",\n    \"dataHoraRegistro\": \"2026-03-26T11:30:51\",\n    \"proposicaoObjeto\": null,\n    \"uriProposicaoObjeto\": null\n}"
+  },
+  {
+    "id_ingestao": "4",
+    "id_externo": "2589912-39",
+    "payload_formatado": "{\n    \"id\": \"2589912-39\",\n    \"uri\": \"https://dadosabertos.camara.leg.br/api/v2/votacoes/2589912-39\",\n    \"data\": \"2026-03-26\",\n    \"uriOrgao\": \"https://dadosabertos.camara.leg.br/api/v2/orgaos/180\",\n    \"aprovacao\": 0,\n    \"descricao\": \"Rejeitada a preferência.\",\n    \"uriEvento\": \"https://dadosabertos.camara.leg.br/api/v2/eventos/81441\",\n    \"siglaOrgao\": \"PLEN\",\n    \"dataHoraRegistro\": \"2026-03-26T11:29:40\",\n    \"proposicaoObjeto\": null,\n    \"uriProposicaoObjeto\": null\n}"
+  },
+  {
+    "id_ingestao": "5",
+    "id_externo": "2589912-30",
+    "payload_formatado": "{\n    \"id\": \"2589912-30\",\n    \"uri\": \"https://dadosabertos.camara.leg.br/api/v2/votacoes/2589912-30\",\n    \"data\": \"2026-03-26\",\n    \"uriOrgao\": \"https://dadosabertos.camara.leg.br/api/v2/orgaos/180\",\n    \"aprovacao\": 1,\n    \"descricao\": \"Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.\",\n    \"uriEvento\": \"https://dadosabertos.camara.leg.br/api/v2/eventos/81441\",\n    \"siglaOrgao\": \"PLEN\",\n    \"dataHoraRegistro\": \"2026-03-26T11:17:01\",\n    \"proposicaoObjeto\": null,\n    \"uriProposicaoObjeto\": null\n}"
+  }
+]
